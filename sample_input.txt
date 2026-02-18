@@ -1,0 +1,19 @@
+important.txt
+Project Plan for Q1:
+- Task A: Design database schema
+- Task B: Implement authentication
+- Task C: Write unit tests
+
+
+report.docx
+Monthly Report:
+Revenue increased by 12%
+New users: 350
+Bugs fixed: 27
+
+
+notes.txt
+Meeting Notes:
+- Discuss project timelines
+- Assign responsibilities
+- Review last sprint
